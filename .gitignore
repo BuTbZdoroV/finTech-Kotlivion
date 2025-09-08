@@ -1,0 +1,2 @@
+gateway-service/src/main/resources/application-dev.properties
+user-service/src/main/resources/application-dev.properties
